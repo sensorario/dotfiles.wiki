@@ -1,5 +1,3 @@
-Some git aliases
-
 	st = status
 	co = commit -v
 	lo = log
